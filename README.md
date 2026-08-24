@@ -1,3 +1,5 @@
+
+
 # GameGuard
 
 > **LLM Agent 驱动的游戏自动化测试系统。**
@@ -168,7 +170,7 @@ gameguard generate --doc docs/example_skill_v1.md --out testcases/skill_system/a
 gameguard regress --plan testcases/skill_system/handwritten.yaml --baseline pysim:v1 --candidate pysim:v2
 ```
 
-产出 `artifacts/reports/regress.html`，标记 NEW / FIXED / STABLE_PASS / STABLE_FAIL。
+产出 `artifacts/reports/regress.html`，标记 NEW / FIXED / STABLE_PASS / STABLE_FAIL / MISSING。
 
 ### `gameguard triage` — 事后 Bug 聚类
 
